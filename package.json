@@ -1,0 +1,21 @@
+{
+  "name": "commons-passport-verify",
+  "version": "0.1.0",
+  "description": "Open, read-only verification for AI agents: ERC-8004 registry and control checks, service health grades, and a layered Trust Passport.",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.6"
+  },
+  "bin": {
+    "commons-passport-verify": "./src/passport.ts"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test test/",
+    "cli": "node --experimental-strip-types src/passport.ts"
+  },
+  "dependencies": {
+    "viem": "^2.58.13"
+  }
+}
